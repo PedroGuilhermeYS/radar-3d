@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radar 3D: preços de impressoras e filamentos</title>
+  <meta name="description" content="Preços, promoções e lojas de impressoras 3D e filamentos PLA, PETG, ABS, ASA e TPU no Brasil, analisados com MongoDB.">
+  <meta name="theme-color" content="#f1f3f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1315" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23182329'/><path d='M8 22h16M8 17h16M8 12h16' stroke='%23f47230' stroke-width='3' stroke-linecap='round'/></svg>">
+  <link rel="preload" href="/fontes/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="tema.js"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <a class="marca" href="#inicio"><span class="camadas" aria-hidden="true"><i></i><i></i><i></i></span>Radar 3D</a>
+    <nav aria-label="Seções">
+      <a href="#inicio">Início</a>
+      <a href="#impressoras">Impressoras</a>
+      <a href="#filamentos">Filamentos</a>
+      <a href="#promocoes">Promoções</a>
+      <a href="#lojas">Lojas</a>
+      <a href="#perguntas">Perguntas</a>
+      <a href="#confianca">Confiança</a>
+      <a href="#banco">Banco</a>
+    </nav>
+    <button class="tema" id="tema" type="button" aria-label="Mudar o tema">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+      <span>Automático</span>
+    </button>
+  </header>
+  <div class="progresso" id="progresso" hidden></div>
+  <main id="conteudo" tabindex="-1"></main>
+  <footer class="rodape">
+    <p>Mini-projeto de Tópicos Avançados de Banco de Dados. Preços lidos nas vitrines públicas das lojas, sem frete nem imposto de importação. Confira sempre no site da loja antes de comprar.</p>
+    <p id="rodape-coleta"></p>
+  </footer>
+  <dialog id="detalhe" aria-labelledby="detalhe-titulo"></dialog>
+  <div id="avisos" class="avisos" role="status" aria-live="polite"></div>
+  <div id="dica" role="status" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

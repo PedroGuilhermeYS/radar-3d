@@ -1,0 +1,17 @@
+[
+  { "_id": "kabum", "nome": "KaBuM!", "site": "https://www.kabum.com.br", "perfil": "Marketplace" },
+  { "_id": "3dfila", "nome": "3D Fila", "site": "https://3dfila.com.br", "perfil": "Fabricante de filamento" },
+  { "_id": "3dlab", "nome": "3D Lab", "site": "https://3dlab.com.br", "perfil": "Fabricante de filamento" },
+  { "_id": "3dprime", "nome": "3D Prime", "site": "https://3dprime.com.br", "perfil": "Fabricante de filamento" },
+  { "_id": "voolt3d", "nome": "Voolt3D", "site": "https://voolt3d.com.br", "perfil": "Fabricante de filamento" },
+  { "_id": "f3d", "nome": "F3D Filamentos", "site": "https://www.filamentos3dbrasil.com.br", "perfil": "Fabricante de filamento" },
+  { "_id": "beehive", "nome": "Beehive 3D", "site": "https://www.beehive.com.br", "perfil": "Revenda" },
+  { "_id": "bestlayer", "nome": "Best Layer 3D", "site": "https://bestlayer3d.com.br", "perfil": "Revenda" },
+  { "_id": "creality", "nome": "Creality Brasil", "site": "https://crealitybrasil.com.br", "perfil": "Loja da marca" },
+  { "_id": "makerhero", "nome": "MakerHero", "site": "https://www.makerhero.com", "perfil": "Revenda" },
+  { "_id": "sethi3d", "nome": "Sethi3D", "site": "https://www.sethi3d.com.br", "perfil": "Fabricante de impressoras" },
+  { "_id": "gtmax3d", "nome": "GTMax3D", "site": "https://www.gtmax3d.com.br", "perfil": "Fabricante de impressoras" },
+  { "_id": "printalot", "nome": "Printalot", "site": "https://www.printalot.com.br", "perfil": "Fabricante de filamento" },
+  { "_id": "national3d", "nome": "National 3D", "site": "https://www.lojanational3d.com.br", "perfil": "Fabricante de filamento" },
+  { "_id": "aliexpress", "nome": "AliExpress", "site": "https://pt.aliexpress.com", "perfil": "Marketplace aberto" }
+]
